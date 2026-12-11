@@ -1,0 +1,20 @@
+{
+  "name": "pymc_marketing",
+  "package": "pymc-marketing",
+  "version": "1.0.0",
+  "title": "مكتبة pymc_marketing للغة APL",
+  "description": "مكتبة pymc_marketing للغة APL. كلمات عربية للغة APL تلف حزمة pymc_marketing.",
+  "entry": "pymc_marketing_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymc-marketing"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymc_marketing"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymc_marketing"
+}

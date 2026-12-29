@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة pymc_marketing للغة APL
 
 مكتبة pymc_marketing للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pymc_marketing`.
